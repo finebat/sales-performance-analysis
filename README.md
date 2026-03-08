@@ -1,2 +1,4 @@
 # sales-performance-analysis
-Analysis of sales performance using Python and Tableau to identify trends, top products, and seasonal patterns.
+This project analyzes retail sales data to understand purchasing patterns, seasonal demand, and product performance. I evaluated more than 9,000+ sales records and explored how revenue varied across time, product categories, and individual products. The goal was to identify meaningful sales trends and highlight products that contribute the most to revenue so that inventory planning and sales decisions can be better informed.
+
+Using Tableau, I created a dashboard with multiple visualizations including monthly sales trends, regional performance, segment distribution, and top performing products. The analysis revealed a strong seasonal pattern, with sales increasing by 91.1% from August to September. The product level analysis also showed that the highest performing product alone generated 25.2% of the revenue among the top ten products. These insights help highlight revenue concentration and seasonal demand patterns that businesses can use to guide inventory allocation and product strategy.
